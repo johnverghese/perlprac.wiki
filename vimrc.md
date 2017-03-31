@@ -52,19 +52,29 @@ vnoremap '' v`<i'<esc>`>a'<esc>v
 
 iabbrev jjv John Jacob Verghese
 
+" FileType settings  ---------------------------------------- {{{
+" Javascript file settings ---------------------------------- {{{
 augroup filetype_javascript
     autocmd!
     autocmd FileType javascript nnoremap <buffer> <localleader>c I//<esc>
 augroup END
+" }}}
+
+" Python file settings ---------------------------------- {{{
 augroup filetype_python
     autocmd!
     autocmd FileType python let maplocalleader="\\"
     autocmd FileType python nnoremap <buffer> <localleader>c I#<esc>
 augroup END
+" }}}
+
+" HTML file settings ---------------------------------- {{{
 augroup filetype_html
     autocmd!
     autocmd FileType html nnoremap <buffer> <localleader>c I<!--<return>--><esc>kA
 augroup END
+" }}}
+
 " Markdown file settings ---------------------------------- {{{
 augroup filetype_markdown
     autocmd!
@@ -73,9 +83,11 @@ augroup filetype_markdown
     autocmd Filetype markdown nnoremap <localleader>bq 0i     ><esc>
 augroup END
 " }}}
+
 " Vimscript file settings ---------------------------------- {{{
 augroup filetype_vim
     autocmd!
     autocmd FileType vim setlocal foldmethod=marker
 augroup END
+" }}}
 " }}}
